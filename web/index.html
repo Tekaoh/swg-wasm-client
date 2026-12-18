@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+  <meta name="theme-color" content="#020710">
+  <title>Star Wars Galaxies · WebAssembly</title>
+  <link rel="stylesheet" href="/wasm/style.css">
+  <link rel="icon" href="data:,">
+</head>
+<body>
+  <main id="stage">
+    <canvas id="screen" tabindex="0" width="1280" height="720" aria-label="Star Wars Galaxies game"></canvas>
+    <section id="loading" aria-live="polite">
+      <div class="starfield"></div>
+      <div class="deck">
+        <div class="edition">SWG <i></i> WEBASSEMBLY</div>
+        <h1>Star Wars Galaxies</h1>
+        <progress max="100" value="1" aria-label="Loading progress"></progress>
+        <div class="reading"><span id="stageText">Starting the browser player</span><span id="percent">1%</span></div>
+        <button id="retry" hidden>Return to login</button>
+      </div>
+    </section>
+    <div id="edge">
+      <aside id="controls" aria-label="Browser player controls">
+        <div class="actions">
+          <output id="fps" title="Rendered frames per second"></output>
+          <select id="quality" aria-label="Render resolution" title="Render resolution">
+            <option value="0.75">540p</option><option value="1">720p</option>
+            <option value="1.5">1080p</option><option value="2">1440p</option>
+          </select>
+          <select id="limit" aria-label="Frame rate limit" title="Frame rate limit">
+            <option value="30">30 fps cap</option><option value="60" selected>60 fps cap</option>
+            <option value="90">90 fps cap</option><option value="120">120 fps cap</option>
+          </select>
+          <button id="audio" title="Mute or enable sound">Sound on</button>
+          <button id="alt" title="Toggle the game cursor and camera">Alt</button>
+          <button id="escape" title="Send Escape directly to the game">Game Esc</button>
+          <button id="capture" aria-keyshortcuts="Shift+F8" title="Shift + F8 toggles mouse capture">Capture mouse</button>
+          <button id="full" title="Toggle fullscreen">Fullscreen</button>
+        </div>
+        <div class="shortcuts">
+          <span><kbd>Shift + F8</kbd> toggles capture</span>
+          <span class="esc-status">
+            <span id="escMode" role="status"></span>
+            <button id="escHelp" aria-expanded="false" aria-controls="escDetails" hidden>Esc setup</button>
+          </span>
+          <label id="fallback" title="Extra Escape key when your browser reserves Esc during mouse capture or fullscreen">
+            Extra Esc key
+            <select id="menuKey" aria-label="Extra game Escape key">
+              <option value="off">Off</option>
+              <option value="F8">F8</option>
+            </select>
+          </label>
+        </div>
+        <div id="escDetails" hidden>
+          <p id="useHttps" hidden>Log out first. If the server offers HTTPS, <a id="securePlayer">switch this tab to HTTPS</a> and verify its certificate.</p>
+          <p id="braveHelp" hidden>Log out first. Changing Brave Shields reloads the game. Click the lion icon, open <strong>Advanced options</strong> and click the arrow beside <strong>Block fingerprinting</strong>. Turn off only <strong>Keyboard</strong> for this site.</p>
+          <p id="escSteps"></p>
+        </div>
+      </aside>
+    </div>
+    <div id="corner" role="status" hidden>Hold here to release the mouse</div>
+    <div id="toast" role="status" hidden></div>
+  </main>
+  <script type="module" src="/wasm/client.js"></script>
+</body>
+</html>

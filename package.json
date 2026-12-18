@@ -1,0 +1,26 @@
+{
+  "name": "swg-wasm-client",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": {
+    "configure": "python3 -B tools/configure.py",
+    "check": "python3 -B tools/configure.py --check",
+    "build": "build/build.sh",
+    "start": "SWG_WASM_OUTPUT=cache/candidate node bridge/start.mjs",
+    "start:release": "SWG_WASM_OUTPUT=out node bridge/start.mjs",
+    "test": "node --test --test-concurrency=1 tests/controls.test.mjs tests/publish.test.mjs tests/webgl.test.mjs tests/worker.test.mjs tests/start.test.mjs",
+    "test:built": "node --test --test-concurrency=1 tests/*.test.mjs",
+    "test:shaders": "node tests/shaders.mjs && node tests/materials.mjs",
+    "test:browser": "node tests/browser-smoke.mjs"
+  },
+  "dependencies": {
+    "ws": "8.23.3"
+  },
+  "devDependencies": {
+    "playwright-core": "1.62.1"
+  },
+  "description": "WebAssembly and WebGL 2 browser port for the SWG Source client",
+  "engines": {
+    "node": ">=22"
+  }
+}

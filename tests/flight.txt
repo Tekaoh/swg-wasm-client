@@ -1,0 +1,2 @@
+space_tatooine 0 0 0 cockpit
+space_corellia 0 0 0 chase

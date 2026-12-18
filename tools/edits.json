@@ -1,0 +1,822 @@
+{
+ "engine/client/application/Direct3d9/src/win32/Direct3d9_TextureData.cpp": [
+  [
+   "D3DFMT_R8G8B8,        // TF_RGB_565,",
+   "D3DFMT_R5G6B5,        // TF_RGB_565,"
+  ],
+  [
+   "D3DFMT_R8G8B8,        // TF_RGB_555,",
+   "D3DFMT_X1R5G5B5,      // TF_RGB_555,"
+  ]
+ ],
+ "engine/client/library/clientAudio/src/win32/Audio.cpp": [
+  [
+   "AIL_set_sample_file(hSample3d, sampleRawData, 0)",
+   "AIL_set_named_sample_file(hSample3d, nullptr, sampleRawData, iterSample->second.m_fileSize, 0)"
+  ],
+  [
+   "getSpeakerSpec()));",
+   "getSpeakerSpec().c_str()));"
+  ]
+ ],
+ "engine/client/library/clientGame/src/shared/clientEffect/ClientEffectManager.cpp": [
+  [
+   "_STL::",
+   "std::"
+  ]
+ ],
+ "engine/client/library/clientGame/src/shared/core/AuctionManagerClientHistory.cpp": [
+  [
+   "\n\t\tconst stdmap<NetworkId, T>::fwd::iterator it = theMap.find (itemId);\n",
+   "\n\t\tconst typename stdmap<NetworkId, T>::fwd::iterator it = theMap.find (itemId);\n"
+  ]
+ ],
+ "engine/client/library/clientGame/src/shared/core/ClientDataTemplateList.cpp": [
+  [
+   "\nClientDataTemplateListDataResourceList::CreateDataResourceMap *ClientDataTemplateListDataResourceList::ms_bindings = NULL;\n",
+   "\ntemplate<> ClientDataTemplateListDataResourceList::CreateDataResourceMap *ClientDataTemplateListDataResourceList::ms_bindings = NULL;\n"
+  ],
+  [
+   "\nClientDataTemplateListDataResourceList::LoadedDataResourceMap *ClientDataTemplateListDataResourceList::ms_loaded = NULL;\n",
+   "\ntemplate<> ClientDataTemplateListDataResourceList::LoadedDataResourceMap *ClientDataTemplateListDataResourceList::ms_loaded = NULL;\n"
+  ]
+ ],
+ "engine/client/library/clientGame/src/shared/core/ClientExpertiseManager.cpp": [
+  [
+   "\n\tSkillObject const * skill = SkillManager::getInstance().getSkill(expertiseName);\n\tif(!skill)\n\t\treturn false;\n\tconst std::vector<std::string> & commands = skill->getCommandsProvided();\n\tif(!commands.empty())\n",
+   "\n\tSkillObject const * skill = SkillManager::getInstance().getSkill(expertiseName);\n\tif(!skill)\n\t\treturn {};\n\tconst std::vector<std::string> & commands = skill->getCommandsProvided();\n\tif(!commands.empty())\n"
+  ]
+ ],
+ "engine/client/library/clientGame/src/shared/core/CutScene.cpp": [
+  [
+   "s_areaCutSceneLookup.push_back();",
+   "s_areaCutSceneLookup.emplace_back();"
+  ]
+ ],
+ "engine/client/library/clientGame/src/shared/object/ClientMissionObject.cpp": [
+  [
+   "\nvoid ClientMissionObject::Callbacks::StatusChange::modified (ClientMissionObject & target, const int & , const int & , bool) const\n",
+   "\ntemplate<> void ClientMissionObject::Callbacks::StatusChange::modified (ClientMissionObject & target, const int & , const int & , bool) const\n"
+  ],
+  [
+   "\nvoid ClientMissionObject::Callbacks::WaypointChange::modified(ClientMissionObject & target, const Waypoint & oldValue, const Waypoint & newValue, bool ) const\n",
+   "\ntemplate<> void ClientMissionObject::Callbacks::WaypointChange::modified(ClientMissionObject & target, const Waypoint & oldValue, const Waypoint & newValue, bool ) const\n"
+  ],
+  [
+   "\nvoid ClientMissionObject::Callbacks::TypeChange::modified (ClientMissionObject & target, const unsigned int & old, const unsigned int & value, bool) const\n",
+   "\ntemplate<> void ClientMissionObject::Callbacks::TypeChange::modified (ClientMissionObject & target, const unsigned int & old, const unsigned int & value, bool) const\n"
+  ]
+ ],
+ "engine/client/library/clientGame/src/shared/object/ClientObject.cpp": [
+  [
+   "\nvoid ClientObject::Callbacks::NameChange::modified (ClientObject & target, const Unicode::String &, const Unicode::String &, bool) const\n",
+   "\ntemplate<> void ClientObject::Callbacks::NameChange::modified (ClientObject & target, const Unicode::String &, const Unicode::String &, bool) const\n"
+  ],
+  [
+   "\nvoid ClientObject::Callbacks::StringIdChange::modified (ClientObject & target, const StringId &, const StringId &, bool) const\n",
+   "\ntemplate<> void ClientObject::Callbacks::StringIdChange::modified (ClientObject & target, const StringId &, const StringId &, bool) const\n"
+  ],
+  [
+   "\nvoid ClientObject::Callbacks::ComplexityChange::modified (ClientObject & target, const float &, const float &, bool) const\n",
+   "\ntemplate<> void ClientObject::Callbacks::ComplexityChange::modified (ClientObject & target, const float &, const float &, bool) const\n"
+  ],
+  [
+   "\nvoid ClientObject::Callbacks::BankBalance::modified (ClientObject & target, const int &, const int &, bool) const\n",
+   "\ntemplate<> void ClientObject::Callbacks::BankBalance::modified (ClientObject & target, const int &, const int &, bool) const\n"
+  ],
+  [
+   "\nvoid ClientObject::Callbacks::CashBalance::modified (ClientObject & target, const int &, const int &, bool) const\n",
+   "\ntemplate<> void ClientObject::Callbacks::CashBalance::modified (ClientObject & target, const int &, const int &, bool) const\n"
+  ],
+  [
+   "\n\t\t\t\t\tFATAL(!cellProperty, (\"non-NULL cellObject [%s] has NULL cellProperty\", cellObject->getNetworkId().getValueString()));\n",
+   "\n\t\t\t\t\tFATAL(!cellProperty, (\"non-NULL cellObject [%s] has NULL cellProperty\", cellObject->getNetworkId().getValueString().c_str()));\n"
+  ]
+ ],
+ "engine/client/library/clientGame/src/shared/object/ClientPlayerQuestObject.cpp": [
+  [
+   "\nvoid ClientPlayerQuestObject::Callbacks::TaskCountChanged::modified(ClientPlayerQuestObject & /*target*/, const int & /*old*/, const int & /*value*/, bool /*isLocal*/) const\n",
+   "\ntemplate<> void ClientPlayerQuestObject::Callbacks::TaskCountChanged::modified(ClientPlayerQuestObject & /*target*/, const int & /*old*/, const int & /*value*/, bool /*isLocal*/) const\n"
+  ]
+ ],
+ "engine/client/library/clientGame/src/shared/object/ClientWaypointObject.cpp": [
+  [
+   "\nvoid ClientWaypointObject::Callbacks::ActiveChange::modified (ClientWaypointObject & target, const bool & old, const bool & value, bool) const\n",
+   "\ntemplate<> void ClientWaypointObject::Callbacks::ActiveChange::modified (ClientWaypointObject & target, const bool & old, const bool & value, bool) const\n"
+  ],
+  [
+   "\nvoid ClientWaypointObject::Callbacks::LocationChange::modified (ClientWaypointObject & target, const Vector &, const Vector &, bool) const\n",
+   "\ntemplate<> void ClientWaypointObject::Callbacks::LocationChange::modified (ClientWaypointObject & target, const Vector &, const Vector &, bool) const\n"
+  ],
+  [
+   "\nvoid ClientWaypointObject::Callbacks::ColorChange::modified (ClientWaypointObject & target, const std::string &, const std::string & , bool) const\n",
+   "\ntemplate<> void ClientWaypointObject::Callbacks::ColorChange::modified (ClientWaypointObject & target, const std::string &, const std::string & , bool) const\n"
+  ],
+  [
+   "\nvoid ClientWaypointObject::Callbacks::PlanetChange::modified (ClientWaypointObject & target, const std::string &, const std::string & val, bool) const\n",
+   "\ntemplate<> void ClientWaypointObject::Callbacks::PlanetChange::modified (ClientWaypointObject & target, const std::string &, const std::string & val, bool) const\n"
+  ],
+  [
+   "\nvoid ClientWaypointObject::Callbacks::CellChange::modified(ClientWaypointObject & target, const NetworkId &, const NetworkId &, bool) const\n",
+   "\ntemplate<> void ClientWaypointObject::Callbacks::CellChange::modified(ClientWaypointObject & target, const NetworkId &, const NetworkId &, bool) const\n"
+  ]
+ ],
+ "engine/client/library/clientGame/src/shared/object/CreatureObject.cpp": [
+  [
+   "\nvoid CreatureObject::Callbacks::IncapacityChanged::modified(CreatureObject & target, const int &, const int &, bool) const\n",
+   "\ntemplate<> void CreatureObject::Callbacks::IncapacityChanged::modified(CreatureObject & target, const int &, const int &, bool) const\n"
+  ],
+  [
+   "\nvoid CreatureObject::Callbacks::GroupInviterChanged::modified(CreatureObject & target, const CreatureObject::PlayerAndShipPair &, const CreatureObject::PlayerAndShipPair & newValue, bool) const\n",
+   "\ntemplate<> void CreatureObject::Callbacks::GroupInviterChanged::modified(CreatureObject & target, const CreatureObject::PlayerAndShipPair &, const CreatureObject::PlayerAndShipPair & newValue, bool) const\n"
+  ],
+  [
+   "\nvoid CreatureObject::Callbacks::TotalLevelXpChanged::modified(CreatureObject & target, const int & /*oldLevelXp*/, const int & /*newLevelXp*/, bool) const\n",
+   "\ntemplate<> void CreatureObject::Callbacks::TotalLevelXpChanged::modified(CreatureObject & target, const int & /*oldLevelXp*/, const int & /*newLevelXp*/, bool) const\n"
+  ],
+  [
+   "\nvoid CreatureObject::Callbacks::LevelChanged::modified(CreatureObject & target, const int & /*oldLevel*/, const int & /*newLevel*/, bool) const\n",
+   "\ntemplate<> void CreatureObject::Callbacks::LevelChanged::modified(CreatureObject & target, const int & /*oldLevel*/, const int & /*newLevel*/, bool) const\n"
+  ],
+  [
+   "\nvoid CreatureObject::Callbacks::MoodChanged::modified(CreatureObject & target, const uint8 &, const uint8 & current, bool) const\n",
+   "\ntemplate<> void CreatureObject::Callbacks::MoodChanged::modified(CreatureObject & target, const uint8 &, const uint8 & current, bool) const\n"
+  ],
+  [
+   "\nvoid CreatureObject::Callbacks::AnimationMoodChanged::modified (CreatureObject &target, const std::string &, const std::string &newValue, bool) const\n",
+   "\ntemplate<> void CreatureObject::Callbacks::AnimationMoodChanged::modified (CreatureObject &target, const std::string &, const std::string &newValue, bool) const\n"
+  ],
+  [
+   "\nvoid CreatureObject::Callbacks::AnimatingSkillDataChanged::modified (CreatureObject &target, const std::string &, const std::string &newValue, bool) const\n",
+   "\ntemplate<> void CreatureObject::Callbacks::AnimatingSkillDataChanged::modified (CreatureObject &target, const std::string &, const std::string &newValue, bool) const\n"
+  ],
+  [
+   "\nvoid CreatureObject::Callbacks::ScaleFactorChanged::modified (CreatureObject & target, const float & , const float & newValue, bool) const\n",
+   "\ntemplate<> void CreatureObject::Callbacks::ScaleFactorChanged::modified (CreatureObject & target, const float & , const float & newValue, bool) const\n"
+  ],
+  [
+   "\nvoid CreatureObject::Callbacks::StatesChanged::modified (CreatureObject & target, const uint64 &oldStates, const uint64 &newStates, bool) const\n",
+   "\ntemplate<> void CreatureObject::Callbacks::StatesChanged::modified (CreatureObject & target, const uint64 &oldStates, const uint64 &newStates, bool) const\n"
+  ],
+  [
+   "\nvoid CreatureObject::Callbacks::VisualPostureChanged::modified (CreatureObject & target, const int8 & oldPosture, const int8 & newPosture, bool) const\n",
+   "\ntemplate<> void CreatureObject::Callbacks::VisualPostureChanged::modified (CreatureObject & target, const int8 & oldPosture, const int8 & newPosture, bool) const\n"
+  ],
+  [
+   "\nvoid CreatureObject::Callbacks::ServerPostureChanged::modified (CreatureObject & target, const int8 & oldPosture, const int8 & newPosture, bool) const\n",
+   "\ntemplate<> void CreatureObject::Callbacks::ServerPostureChanged::modified (CreatureObject & target, const int8 & oldPosture, const int8 & newPosture, bool) const\n"
+  ],
+  [
+   "\nvoid CreatureObject::Callbacks::LookAtTargetChanged::modified (CreatureObject & target, const CachedNetworkId & oldId, const CachedNetworkId & newId, bool) const\n",
+   "\ntemplate<> void CreatureObject::Callbacks::LookAtTargetChanged::modified (CreatureObject & target, const CachedNetworkId & oldId, const CachedNetworkId & newId, bool) const\n"
+  ],
+  [
+   "\nvoid CreatureObject::Callbacks::IntendedTargetChanged::modified (CreatureObject & target, const CachedNetworkId & oldId, const CachedNetworkId & newId, bool) const\n",
+   "\ntemplate<> void CreatureObject::Callbacks::IntendedTargetChanged::modified (CreatureObject & target, const CachedNetworkId & oldId, const CachedNetworkId & newId, bool) const\n"
+  ],
+  [
+   "\nvoid CreatureObject::Callbacks::CurrentWeaponChanged::modified (CreatureObject & target, const CachedNetworkId & oldId, const CachedNetworkId & newId, bool) const\n",
+   "\ntemplate<> void CreatureObject::Callbacks::CurrentWeaponChanged::modified (CreatureObject & target, const CachedNetworkId & oldId, const CachedNetworkId & newId, bool) const\n"
+  ],
+  [
+   "\nvoid CreatureObject::Callbacks::GroupChanged::modified (CreatureObject & target, const CachedNetworkId & oldGroup, const CachedNetworkId & newGroup, bool) const\n",
+   "\ntemplate<> void CreatureObject::Callbacks::GroupChanged::modified (CreatureObject & target, const CachedNetworkId & oldGroup, const CachedNetworkId & newGroup, bool) const\n"
+  ],
+  [
+   "\nvoid CreatureObject::Callbacks::PerformanceTypeChanged::modified (CreatureObject &target, const int &old, const int &value, bool local) const\n",
+   "\ntemplate<> void CreatureObject::Callbacks::PerformanceTypeChanged::modified (CreatureObject &target, const int &old, const int &value, bool local) const\n"
+  ],
+  [
+   "\nvoid CreatureObject::Callbacks::CoverVisibilityChanged::modified(CreatureObject & target, const bool & , const bool & isVisible, bool) const\n",
+   "\ntemplate<> void CreatureObject::Callbacks::CoverVisibilityChanged::modified(CreatureObject & target, const bool & , const bool & isVisible, bool) const\n"
+  ],
+  [
+   "\nvoid CreatureObject::Callbacks::HologramTypeChanged::modified(CreatureObject &target, const int32 &old, const int32 &value, bool local) const \n",
+   "\ntemplate<> void CreatureObject::Callbacks::HologramTypeChanged::modified(CreatureObject &target, const int32 &old, const int32 &value, bool local) const \n"
+  ],
+  [
+   "\nvoid CreatureObject::Callbacks::VisibleOnMapAndRadarChanged::modified(CreatureObject &target, const bool &old, const bool &value, bool local) const \n",
+   "\ntemplate<> void CreatureObject::Callbacks::VisibleOnMapAndRadarChanged::modified(CreatureObject &target, const bool &old, const bool &value, bool local) const \n"
+  ],
+  [
+   "\nvoid CreatureObject::Callbacks::AlternateAppearanceSharedObjectTemplateNameChanged::modified (CreatureObject &target, const std::string &oldTemplateName, const std::string &newTemplateName, bool) const\n",
+   "\ntemplate<> void CreatureObject::Callbacks::AlternateAppearanceSharedObjectTemplateNameChanged::modified (CreatureObject &target, const std::string &oldTemplateName, const std::string &newTemplateName, bool) const\n"
+  ],
+  [
+   "std::make_pair<NetworkId, TangibleObject const *>",
+   "std::pair<NetworkId, TangibleObject const *>"
+  ]
+ ],
+ "engine/client/library/clientGame/src/shared/object/ManufactureSchematicObject.cpp": [
+  [
+   "\nvoid ManufactureSchematicObject::Callbacks::ChangeSignal::modified (ManufactureSchematicObject & target, const uint8 &, const uint8 &, bool) const\n",
+   "\ntemplate<> void ManufactureSchematicObject::Callbacks::ChangeSignal::modified (ManufactureSchematicObject & target, const uint8 &, const uint8 &, bool) const\n"
+  ],
+  [
+   "\nvoid ManufactureSchematicObject::Callbacks::ChangeDraft::modified (ManufactureSchematicObject & target, const uint32 & old, const uint32 & current, bool) const\n",
+   "\ntemplate<> void ManufactureSchematicObject::Callbacks::ChangeDraft::modified (ManufactureSchematicObject & target, const uint32 & old, const uint32 & current, bool) const\n"
+  ],
+  [
+   "\nvoid ManufactureSchematicObject::Callbacks::ChangeAppearance::modified (ManufactureSchematicObject & target, const std::string & old, const std::string & current, bool) const\n",
+   "\ntemplate<> void ManufactureSchematicObject::Callbacks::ChangeAppearance::modified (ManufactureSchematicObject & target, const std::string & old, const std::string & current, bool) const\n"
+  ],
+  [
+   "\nvoid ManufactureSchematicObject::Callbacks::ChangeAppearanceData::modified (ManufactureSchematicObject & target, const std::string & old, const std::string & current, bool) const\n",
+   "\ntemplate<> void ManufactureSchematicObject::Callbacks::ChangeAppearanceData::modified (ManufactureSchematicObject & target, const std::string & old, const std::string & current, bool) const\n"
+  ]
+ ],
+ "engine/client/library/clientGame/src/shared/object/PlayerObject.cpp": [
+  [
+   "\nvoid PlayerObject::Callbacks::PetChanged::modified(PlayerObject & target, const NetworkId &oldValue, const NetworkId &newValue, bool local) const\n",
+   "\ntemplate<> void PlayerObject::Callbacks::PetChanged::modified(PlayerObject & target, const NetworkId &oldValue, const NetworkId &newValue, bool local) const\n"
+  ],
+  [
+   "\nvoid PlayerObject::Callbacks::TitleChanged::modified(PlayerObject &target, const std::string &, const std::string &newValue, bool /* local */) const\n",
+   "\ntemplate<> void PlayerObject::Callbacks::TitleChanged::modified(PlayerObject &target, const std::string &, const std::string &newValue, bool /* local */) const\n"
+  ],
+  [
+   "\nvoid PlayerObject::Callbacks::PrivledgedTitleChanged::modified(PlayerObject &target, const int8&, const int8&, bool /* local */) const\n",
+   "\ntemplate<> void PlayerObject::Callbacks::PrivledgedTitleChanged::modified(PlayerObject &target, const int8&, const int8&, bool /* local */) const\n"
+  ],
+  [
+   "\nvoid PlayerObject::Callbacks::SkillTemplateChanged::modified(PlayerObject & target, const std::string & /*oldValue*/, const std::string &newValue, bool /* local */) const\n",
+   "\ntemplate<> void PlayerObject::Callbacks::SkillTemplateChanged::modified(PlayerObject & target, const std::string & /*oldValue*/, const std::string &newValue, bool /* local */) const\n"
+  ],
+  [
+   "\nvoid PlayerObject::Callbacks::ShowBackpackChanged::modified(PlayerObject & target, const  bool & /*old*/, const  bool & value, bool /*isLocal*/) const\n",
+   "\ntemplate<> void PlayerObject::Callbacks::ShowBackpackChanged::modified(PlayerObject & target, const  bool & /*old*/, const  bool & value, bool /*isLocal*/) const\n"
+  ],
+  [
+   "\nvoid PlayerObject::Callbacks::ShowHelmetChanged::modified(PlayerObject & target, const  bool & /*old*/, const  bool & value, bool /*isLocal*/) const\n",
+   "\ntemplate<> void PlayerObject::Callbacks::ShowHelmetChanged::modified(PlayerObject & target, const  bool & /*old*/, const  bool & value, bool /*isLocal*/) const\n"
+  ],
+  [
+   "\nvoid PlayerObject::Callbacks::WorkingSkillChanged::modified(PlayerObject & /*target*/, const std::string & /*oldValue*/, const std::string &newValue, bool /* local */) const\n",
+   "\ntemplate<> void PlayerObject::Callbacks::WorkingSkillChanged::modified(PlayerObject & /*target*/, const std::string & /*oldValue*/, const std::string &newValue, bool /* local */) const\n"
+  ],
+  [
+   "\nvoid PlayerObject::Callbacks::CitizenshipCityChanged::modified(PlayerObject &target, const std::string &, const std::string &newValue, bool /* local */) const\n",
+   "\ntemplate<> void PlayerObject::Callbacks::CitizenshipCityChanged::modified(PlayerObject &target, const std::string &, const std::string &newValue, bool /* local */) const\n"
+  ],
+  [
+   "\nvoid PlayerObject::Callbacks::CitizenshipTypeChanged::modified(PlayerObject &target, const int8 &, const int8 &newValue, bool /* local */) const\n",
+   "\ntemplate<> void PlayerObject::Callbacks::CitizenshipTypeChanged::modified(PlayerObject &target, const int8 &, const int8 &newValue, bool /* local */) const\n"
+  ],
+  [
+   "\nvoid PlayerObject::Callbacks::CityGcwRegionDefenderChanged::modified(PlayerObject &target, const std::pair<std::string, std::pair<bool, bool> > &, const std::pair<std::string, std::pair<bool, bool> > &newValue, bool /* local */) const\n",
+   "\ntemplate<> void PlayerObject::Callbacks::CityGcwRegionDefenderChanged::modified(PlayerObject &target, const std::pair<std::string, std::pair<bool, bool> > &, const std::pair<std::string, std::pair<bool, bool> > &newValue, bool /* local */) const\n"
+  ],
+  [
+   "\nvoid PlayerObject::Callbacks::GuildGcwRegionDefenderChanged::modified(PlayerObject &target, const std::pair<std::string, std::pair<bool, bool> > &, const std::pair<std::string, std::pair<bool, bool> > &newValue, bool /* local */) const\n",
+   "\ntemplate<> void PlayerObject::Callbacks::GuildGcwRegionDefenderChanged::modified(PlayerObject &target, const std::pair<std::string, std::pair<bool, bool> > &, const std::pair<std::string, std::pair<bool, bool> > &newValue, bool /* local */) const\n"
+  ],
+  [
+   "\nvoid PlayerObject::Callbacks::GalacticReserveDepositChanged::modified(PlayerObject &target, const int8 &, const int8 &, bool /* local */) const\n",
+   "\ntemplate<> void PlayerObject::Callbacks::GalacticReserveDepositChanged::modified(PlayerObject &target, const int8 &, const int8 &, bool /* local */) const\n"
+  ],
+  [
+   "\nvoid PlayerObject::Callbacks::ExperienceChanged::modified(PlayerObject & target, const int &, const int & , bool) const\n",
+   "\ntemplate<> void PlayerObject::Callbacks::ExperienceChanged::modified(PlayerObject & target, const int &, const int & , bool) const\n"
+  ],
+  [
+   "\nvoid PlayerObject::Callbacks::CompletedQuestsChanged::modified(PlayerObject & target, const BitArray &, const BitArray & , bool) const\n",
+   "\ntemplate<> void PlayerObject::Callbacks::CompletedQuestsChanged::modified(PlayerObject & target, const BitArray &, const BitArray & , bool) const\n"
+  ],
+  [
+   "\nvoid PlayerObject::Callbacks::ActiveQuestsChanged::modified(PlayerObject & target, const BitArray &, const BitArray & , bool) const\n",
+   "\ntemplate<> void PlayerObject::Callbacks::ActiveQuestsChanged::modified(PlayerObject & target, const BitArray &, const BitArray & , bool) const\n"
+  ],
+  [
+   "\nvoid PlayerObject::Callbacks::CurrentQuestChanged::modified(PlayerObject & target, const uint32 &, const uint32 &, bool) const\n",
+   "\ntemplate<> void PlayerObject::Callbacks::CurrentQuestChanged::modified(PlayerObject & target, const uint32 &, const uint32 &, bool) const\n"
+  ],
+  [
+   "\nvoid PlayerObject::Callbacks::CollectionsChanged::modified(PlayerObject & target, const BitArray &, const BitArray &, bool) const\n",
+   "\ntemplate<> void PlayerObject::Callbacks::CollectionsChanged::modified(PlayerObject & target, const BitArray &, const BitArray &, bool) const\n"
+  ]
+ ],
+ "engine/client/library/clientGame/src/shared/object/ResourceContainerObject.cpp": [
+  [
+   "\nvoid ResourceContainerObject::Callbacks::ResourceChange::modified (ResourceContainerObject & target, const NetworkId &, const NetworkId &, bool) const\n",
+   "\ntemplate<> void ResourceContainerObject::Callbacks::ResourceChange::modified (ResourceContainerObject & target, const NetworkId &, const NetworkId &, bool) const\n"
+  ],
+  [
+   "\nvoid ResourceContainerObject::Callbacks::ResourceNameChange::modified (ResourceContainerObject & target, const StringId &, const StringId &resourceStringId, bool) const\n",
+   "\ntemplate<> void ResourceContainerObject::Callbacks::ResourceNameChange::modified (ResourceContainerObject & target, const StringId &, const StringId &resourceStringId, bool) const\n"
+  ],
+  [
+   "\nvoid ResourceContainerObject::Callbacks::ResourceQuantityChange::modified(ResourceContainerObject & target, const int &, const int &, bool) const\n",
+   "\ntemplate<> void ResourceContainerObject::Callbacks::ResourceQuantityChange::modified(ResourceContainerObject & target, const int &, const int &, bool) const\n"
+  ]
+ ],
+ "engine/client/library/clientGame/src/shared/object/ShipObject.cpp": [
+  [
+   "\nvoid ShipObject::Callbacks::LookAtTargetChanged::modified (ShipObject & target, const CachedNetworkId & oldId, const CachedNetworkId & newId, bool) const\n",
+   "\ntemplate<> void ShipObject::Callbacks::LookAtTargetChanged::modified (ShipObject & target, const CachedNetworkId & oldId, const CachedNetworkId & newId, bool) const\n"
+  ],
+  [
+   "\nvoid ShipObject::Callbacks::DroidPcdChanged::modified(ShipObject &target, NetworkId const &, NetworkId const &, bool) const\n",
+   "\ntemplate<> void ShipObject::Callbacks::DroidPcdChanged::modified(ShipObject &target, NetworkId const &, NetworkId const &, bool) const\n"
+  ],
+  [
+   "\nvoid ShipObject::Callbacks::ShipIdChanged::modified(ShipObject &target, uint16 const &oldId, uint16 const &newId, bool) const\n",
+   "\ntemplate<> void ShipObject::Callbacks::ShipIdChanged::modified(ShipObject &target, uint16 const &oldId, uint16 const &newId, bool) const\n"
+  ],
+  [
+   "\nvoid ShipObject::Callbacks::CargoChanged::modified(ShipObject &target, int const &, int const &, bool) const\n",
+   "\ntemplate<> void ShipObject::Callbacks::CargoChanged::modified(ShipObject &target, int const &, int const &, bool) const\n"
+  ]
+ ],
+ "engine/client/library/clientGame/src/shared/object/ShipObject_Components.cpp": [
+  [
+   "\nvoid ShipObject::Callbacks::LookAtTargetSlotChanged::modified (ShipObject &target, const int &old, const int &value, bool local) const\n",
+   "\ntemplate<> void ShipObject::Callbacks::LookAtTargetSlotChanged::modified (ShipObject &target, const int &old, const int &value, bool local) const\n"
+  ],
+  [
+   "\nvoid ShipObject::Callbacks::TargetableSlotBitfieldChanged::modified (ShipObject &target, const BitArray &old, const BitArray &value, bool local) const\n",
+   "\ntemplate<> void ShipObject::Callbacks::TargetableSlotBitfieldChanged::modified (ShipObject &target, const BitArray &old, const BitArray &value, bool local) const\n"
+  ]
+ ],
+ "engine/client/library/clientGame/src/shared/object/TangibleObject.cpp": [
+  [
+   "\nvoid TangibleObject::Callbacks::DamageTaken::modified(TangibleObject & target, const int& oldValue, const int& value, bool) const\n",
+   "\ntemplate<> void TangibleObject::Callbacks::DamageTaken::modified(TangibleObject & target, const int& oldValue, const int& value, bool) const\n"
+  ]
+ ],
+ "engine/client/library/clientGame/src/shared/object/TangibleObject.h": [
+  [
+   "\ninline void TangibleObject::Callbacks::AppearanceData::modified(TangibleObject & target, const std::string& oldValue, const std::string & value, bool isLocal) const\n",
+   "\ntemplate<> inline void TangibleObject::Callbacks::AppearanceData::modified(TangibleObject & target, const std::string& oldValue, const std::string & value, bool isLocal) const\n"
+  ],
+  [
+   "\ninline void TangibleObject::Callbacks::ConditionModified::modified (TangibleObject& target, const int& oldValue, const int& newValue, const bool ) const\n",
+   "\ntemplate<> inline void TangibleObject::Callbacks::ConditionModified::modified (TangibleObject& target, const int& oldValue, const int& newValue, const bool ) const\n"
+  ],
+  [
+   "\ninline void TangibleObject::Callbacks::MaxHitPointsModified::modified (TangibleObject& target, const int& oldValue, const int& newValue, const bool ) const\n",
+   "\ntemplate<> inline void TangibleObject::Callbacks::MaxHitPointsModified::modified (TangibleObject& target, const int& oldValue, const int& newValue, const bool ) const\n"
+  ]
+ ],
+ "engine/client/library/clientGame/src/shared/object/WeaponObject.cpp": [
+  [
+   "\nvoid WeaponObject::Callbacks::MinRangeChanged::modified(WeaponObject &target, const float &old, const float &value, bool local) const \n",
+   "\ntemplate<> void WeaponObject::Callbacks::MinRangeChanged::modified(WeaponObject &target, const float &old, const float &value, bool local) const \n"
+  ],
+  [
+   "\nvoid WeaponObject::Callbacks::MaxRangeChanged::modified(WeaponObject &target, const float &old, const float &value, bool local) const \n",
+   "\ntemplate<> void WeaponObject::Callbacks::MaxRangeChanged::modified(WeaponObject &target, const float &old, const float &value, bool local) const \n"
+  ]
+ ],
+ "engine/client/library/clientGame/src/shared/objectTemplate/ClientDataFile_DestructionSequence.cpp": [
+  [
+   "\n\t\t\t\tWARNING(true, (\"ClientDataFile::DestructionSequence invalid hardpoint [%s] for parent object [%s]\", m_hardpointName.c_str(), parent.getDebugInformation()));\n",
+   "\n\t\t\t\tWARNING(true, (\"ClientDataFile::DestructionSequence invalid hardpoint [%s] for parent object [%s]\", m_hardpointName.c_str(), parent.getDebugInformation().c_str()));\n"
+  ]
+ ],
+ "engine/client/library/clientGame/src/shared/space/ShipComponentPowerEffectsManagerClient.cpp": [
+  [
+   "\n\t\t\tWARNING(true, (\"ShipComponentPowerEffectsManagerClient invalid ship chassis for ship [%s]\", ship.getDebugInformation()));\n",
+   "\n\t\t\tWARNING(true, (\"ShipComponentPowerEffectsManagerClient invalid ship chassis for ship [%s]\", ship.getDebugInformation().c_str()));\n"
+  ]
+ ],
+ "engine/client/library/clientGame/src/shared/synchronizedUi/ClientInstallationSynchronizedUi.cpp": [
+  [
+   "\nvoid ClientInstallationSynchronizedUi::Callbacks::ResourcePool::modified(ClientInstallationSynchronizedUi & target, const NetworkId &, const NetworkId &, bool) const\n",
+   "\ntemplate<> void ClientInstallationSynchronizedUi::Callbacks::ResourcePool::modified(ClientInstallationSynchronizedUi & target, const NetworkId &, const NetworkId &, bool) const\n"
+  ],
+  [
+   "\nvoid ClientInstallationSynchronizedUi::Callbacks::Active::modified(ClientInstallationSynchronizedUi & target, const uint8 &oldValue , const uint8 & value, bool) const\n",
+   "\ntemplate<> void ClientInstallationSynchronizedUi::Callbacks::Active::modified(ClientInstallationSynchronizedUi & target, const uint8 &oldValue , const uint8 & value, bool) const\n"
+  ],
+  [
+   "\nvoid ClientInstallationSynchronizedUi::Callbacks::Hopper::modified(ClientInstallationSynchronizedUi & target, const float & , const float &, bool ) const\n",
+   "\ntemplate<> void ClientInstallationSynchronizedUi::Callbacks::Hopper::modified(ClientInstallationSynchronizedUi & target, const float & , const float &, bool ) const\n"
+  ],
+  [
+   "\nvoid ClientInstallationSynchronizedUi::Callbacks::HopperMax::modified(ClientInstallationSynchronizedUi & target, const int & , const int &, bool ) const\n",
+   "\ntemplate<> void ClientInstallationSynchronizedUi::Callbacks::HopperMax::modified(ClientInstallationSynchronizedUi & target, const int & , const int &, bool ) const\n"
+  ],
+  [
+   "\nvoid ClientInstallationSynchronizedUi::Callbacks::ExtractionRate::modified(ClientInstallationSynchronizedUi & target, const float & , const float &, bool ) const\n",
+   "\ntemplate<> void ClientInstallationSynchronizedUi::Callbacks::ExtractionRate::modified(ClientInstallationSynchronizedUi & target, const float & , const float &, bool ) const\n"
+  ],
+  [
+   "\nvoid ClientInstallationSynchronizedUi::Callbacks::ExtractionRateMax::modified(ClientInstallationSynchronizedUi & target, const int & , const int &, bool ) const\n",
+   "\ntemplate<> void ClientInstallationSynchronizedUi::Callbacks::ExtractionRateMax::modified(ClientInstallationSynchronizedUi & target, const int & , const int &, bool ) const\n"
+  ],
+  [
+   "\nvoid ClientInstallationSynchronizedUi::Callbacks::ResourcePoolsModified::modified(ClientInstallationSynchronizedUi & target, const uint8 & , const uint8 &, bool ) const\n",
+   "\ntemplate<> void ClientInstallationSynchronizedUi::Callbacks::ResourcePoolsModified::modified(ClientInstallationSynchronizedUi & target, const uint8 & , const uint8 &, bool ) const\n"
+  ],
+  [
+   "\nvoid ClientInstallationSynchronizedUi::Callbacks::Condition::modified(ClientInstallationSynchronizedUi & target, const int8 & , const int8 &, bool ) const\n",
+   "\ntemplate<> void ClientInstallationSynchronizedUi::Callbacks::Condition::modified(ClientInstallationSynchronizedUi & target, const int8 & , const int8 &, bool ) const\n"
+  ],
+  [
+   "\n\t\tREPORT_LOG(true, (\"Inserted the %dth pool %s\\n\", c, nid.getValueString()));\n",
+   "\n\t\tREPORT_LOG(true, (\"Inserted the %dth pool %s\\n\", c, nid.getValueString().c_str()));\n"
+  ],
+  [
+   "\n\t\tREPORT_LOG(true, (\"Inserted the %dth typeid %s\\n\", c, nid.getValueString()));\n",
+   "\n\t\tREPORT_LOG(true, (\"Inserted the %dth typeid %s\\n\", c, nid.getValueString().c_str()));\n"
+  ],
+  [
+   "\n\t\tREPORT_LOG(true, (\"Deleted the %dth pool %s\\n\", c, nid.getValueString()));\n",
+   "\n\t\tREPORT_LOG(true, (\"Deleted the %dth pool %s\\n\", c, nid.getValueString().c_str()));\n"
+  ],
+  [
+   "\n\t\tREPORT_LOG(true, (\"Deleted the %dth typeid %s\\n\", c, nid.getValueString()));\n",
+   "\n\t\tREPORT_LOG(true, (\"Deleted the %dth typeid %s\\n\", c, nid.getValueString().c_str()));\n"
+  ]
+ ],
+ "engine/client/library/clientGame/src/shared/synchronizedUi/ClientManufactureSchematicSynchronizedUi.cpp": [
+  [
+   "\nvoid ClientManufactureSchematicSynchronizedUi::Callbacks::Ready::modified(ClientManufactureSchematicSynchronizedUi & target, const bool & , const bool & , bool) const\n",
+   "\ntemplate<> void ClientManufactureSchematicSynchronizedUi::Callbacks::Ready::modified(ClientManufactureSchematicSynchronizedUi & target, const bool & , const bool & , bool) const\n"
+  ],
+  [
+   "\nvoid ClientManufactureSchematicSynchronizedUi::Callbacks::Ingredients::modified(ClientManufactureSchematicSynchronizedUi & target, const uint8 & , const uint8 & , bool) const\n",
+   "\ntemplate<> void ClientManufactureSchematicSynchronizedUi::Callbacks::Ingredients::modified(ClientManufactureSchematicSynchronizedUi & target, const uint8 & , const uint8 & , bool) const\n"
+  ],
+  [
+   "\nvoid ClientManufactureSchematicSynchronizedUi::Callbacks::Customization::modified(ClientManufactureSchematicSynchronizedUi & target, const uint8 & , const uint8 & , bool) const\n",
+   "\ntemplate<> void ClientManufactureSchematicSynchronizedUi::Callbacks::Customization::modified(ClientManufactureSchematicSynchronizedUi & target, const uint8 & , const uint8 & , bool) const\n"
+  ]
+ ],
+ "engine/client/library/clientSkeletalAnimation/src/shared/animation/CompressedKeyframeAnimation.cpp": [
+  [
+   "\n\tMemoryBlockManager *KeyframeTranslationOperation<StaticEvaluator,   StaticEvaluator,   StaticEvaluator>::ms_memoryBlockManager;\n",
+   "\n\ttemplate<> MemoryBlockManager *KeyframeTranslationOperation<StaticEvaluator,   StaticEvaluator,   StaticEvaluator>::ms_memoryBlockManager;\n"
+  ],
+  [
+   "\n\tMemoryBlockManager *KeyframeTranslationOperation<KeyframeEvaluator, StaticEvaluator,   StaticEvaluator>::ms_memoryBlockManager;\n",
+   "\n\ttemplate<> MemoryBlockManager *KeyframeTranslationOperation<KeyframeEvaluator, StaticEvaluator,   StaticEvaluator>::ms_memoryBlockManager;\n"
+  ],
+  [
+   "\n\tMemoryBlockManager *KeyframeTranslationOperation<StaticEvaluator,   KeyframeEvaluator, StaticEvaluator>::ms_memoryBlockManager;\n",
+   "\n\ttemplate<> MemoryBlockManager *KeyframeTranslationOperation<StaticEvaluator,   KeyframeEvaluator, StaticEvaluator>::ms_memoryBlockManager;\n"
+  ],
+  [
+   "\n\tMemoryBlockManager *KeyframeTranslationOperation<KeyframeEvaluator, KeyframeEvaluator, StaticEvaluator>::ms_memoryBlockManager;\n",
+   "\n\ttemplate<> MemoryBlockManager *KeyframeTranslationOperation<KeyframeEvaluator, KeyframeEvaluator, StaticEvaluator>::ms_memoryBlockManager;\n"
+  ],
+  [
+   "\n\tMemoryBlockManager *KeyframeTranslationOperation<StaticEvaluator,   StaticEvaluator,   KeyframeEvaluator>::ms_memoryBlockManager;\n",
+   "\n\ttemplate<> MemoryBlockManager *KeyframeTranslationOperation<StaticEvaluator,   StaticEvaluator,   KeyframeEvaluator>::ms_memoryBlockManager;\n"
+  ],
+  [
+   "\n\tMemoryBlockManager *KeyframeTranslationOperation<KeyframeEvaluator, StaticEvaluator,   KeyframeEvaluator>::ms_memoryBlockManager;\n",
+   "\n\ttemplate<> MemoryBlockManager *KeyframeTranslationOperation<KeyframeEvaluator, StaticEvaluator,   KeyframeEvaluator>::ms_memoryBlockManager;\n"
+  ],
+  [
+   "\n\tMemoryBlockManager *KeyframeTranslationOperation<StaticEvaluator,   KeyframeEvaluator, KeyframeEvaluator>::ms_memoryBlockManager;\n",
+   "\n\ttemplate<> MemoryBlockManager *KeyframeTranslationOperation<StaticEvaluator,   KeyframeEvaluator, KeyframeEvaluator>::ms_memoryBlockManager;\n"
+  ],
+  [
+   "\n\tMemoryBlockManager *KeyframeTranslationOperation<KeyframeEvaluator, KeyframeEvaluator, KeyframeEvaluator>::ms_memoryBlockManager;\n",
+   "\n\ttemplate<> MemoryBlockManager *KeyframeTranslationOperation<KeyframeEvaluator, KeyframeEvaluator, KeyframeEvaluator>::ms_memoryBlockManager;\n"
+  ],
+  [
+   ">::ms_memoryBlockManager;",
+   ">::ms_memoryBlockManager = nullptr;"
+  ]
+ ],
+ "engine/client/library/clientSkeletalAnimation/src/shared/animation/KeyframeSkeletalAnimation.cpp": [
+  [
+   "\n\tMemoryBlockManager *KeyframeTranslationOperation<StaticEvaluator,   StaticEvaluator,   StaticEvaluator>::ms_memoryBlockManager;\n",
+   "\n\ttemplate<> MemoryBlockManager *KeyframeTranslationOperation<StaticEvaluator,   StaticEvaluator,   StaticEvaluator>::ms_memoryBlockManager;\n"
+  ],
+  [
+   "\n\tMemoryBlockManager *KeyframeTranslationOperation<KeyframeEvaluator, StaticEvaluator,   StaticEvaluator>::ms_memoryBlockManager;\n",
+   "\n\ttemplate<> MemoryBlockManager *KeyframeTranslationOperation<KeyframeEvaluator, StaticEvaluator,   StaticEvaluator>::ms_memoryBlockManager;\n"
+  ],
+  [
+   "\n\tMemoryBlockManager *KeyframeTranslationOperation<StaticEvaluator,   KeyframeEvaluator, StaticEvaluator>::ms_memoryBlockManager;\n",
+   "\n\ttemplate<> MemoryBlockManager *KeyframeTranslationOperation<StaticEvaluator,   KeyframeEvaluator, StaticEvaluator>::ms_memoryBlockManager;\n"
+  ],
+  [
+   "\n\tMemoryBlockManager *KeyframeTranslationOperation<KeyframeEvaluator, KeyframeEvaluator, StaticEvaluator>::ms_memoryBlockManager;\n",
+   "\n\ttemplate<> MemoryBlockManager *KeyframeTranslationOperation<KeyframeEvaluator, KeyframeEvaluator, StaticEvaluator>::ms_memoryBlockManager;\n"
+  ],
+  [
+   "\n\tMemoryBlockManager *KeyframeTranslationOperation<StaticEvaluator,   StaticEvaluator,   KeyframeEvaluator>::ms_memoryBlockManager;\n",
+   "\n\ttemplate<> MemoryBlockManager *KeyframeTranslationOperation<StaticEvaluator,   StaticEvaluator,   KeyframeEvaluator>::ms_memoryBlockManager;\n"
+  ],
+  [
+   "\n\tMemoryBlockManager *KeyframeTranslationOperation<KeyframeEvaluator, StaticEvaluator,   KeyframeEvaluator>::ms_memoryBlockManager;\n",
+   "\n\ttemplate<> MemoryBlockManager *KeyframeTranslationOperation<KeyframeEvaluator, StaticEvaluator,   KeyframeEvaluator>::ms_memoryBlockManager;\n"
+  ],
+  [
+   "\n\tMemoryBlockManager *KeyframeTranslationOperation<StaticEvaluator,   KeyframeEvaluator, KeyframeEvaluator>::ms_memoryBlockManager;\n",
+   "\n\ttemplate<> MemoryBlockManager *KeyframeTranslationOperation<StaticEvaluator,   KeyframeEvaluator, KeyframeEvaluator>::ms_memoryBlockManager;\n"
+  ],
+  [
+   "\n\tMemoryBlockManager *KeyframeTranslationOperation<KeyframeEvaluator, KeyframeEvaluator, KeyframeEvaluator>::ms_memoryBlockManager;\n",
+   "\n\ttemplate<> MemoryBlockManager *KeyframeTranslationOperation<KeyframeEvaluator, KeyframeEvaluator, KeyframeEvaluator>::ms_memoryBlockManager;\n"
+  ],
+  [
+   ">::ms_memoryBlockManager;",
+   ">::ms_memoryBlockManager = nullptr;"
+  ]
+ ],
+ "engine/client/library/clientSkeletalAnimation/src/shared/animation/SkeletalAnimationTemplateList.cpp": [
+  [
+   "\n\tFATAL(it == ms_creationFunctions->end(), (\"Failed to deregister animation's xml create function for element [%s] --- element not registered.\", elementName));\n",
+   "\n\tFATAL(it == s_xmlCreationFunctions.end(), (\"Failed to deregister animation's xml create function for element [%s] --- element not registered.\", elementName));\n"
+  ]
+ ],
+ "engine/client/library/clientSkeletalAnimation/src/shared/appearance/SkeletalAppearance2.cpp": [
+  [
+   "m_wornAppearanceObjects->push_back();",
+   "m_wornAppearanceObjects->emplace_back();"
+  ]
+ ],
+ "engine/client/library/clientSkeletalAnimation/src/shared/controller/EditableAnimationState.cpp": [
+  [
+   "if (findIt)",
+   "if (findIt != m_stateLinks.end())"
+  ]
+ ],
+ "engine/client/library/clientSkeletalAnimation/src/shared/debug/SkeletalAnimationDebugging.cpp": [
+  [
+   "s_focusObject = false;",
+   "s_focusObject = nullptr;"
+  ]
+ ],
+ "engine/client/library/clientTerrain/src/shared/weather/WeatherManager.cpp": [
+  [
+   "!std::find (ms_weatherChangedFunctionList.end (), ms_weatherChangedFunctionList.begin (), weatherChangedFunction)",
+   "std::find(ms_weatherChangedFunctionList.begin(), ms_weatherChangedFunctionList.end(), weatherChangedFunction)==ms_weatherChangedFunctionList.end()"
+  ]
+ ],
+ "engine/client/library/clientUserInterface/src/shared/core/CuiChatHistory.cpp": [
+  [
+   "\n\t\t\tconst std::map<std::string, T>::const_iterator it = source.find (key);\n",
+   "\n\t\t\tconst typename std::map<std::string, T>::const_iterator it = source.find (key);\n"
+  ]
+ ],
+ "engine/client/library/clientUserInterface/src/shared/core/CuiChatRoomManager.cpp": [
+  [
+   "\n\t\t\tWARNING (true, (\"received receiveOnKickAvatarFromRoom but room [%s] doesn't exist on client.\", msg.getRoomName())); \n",
+   "\n\t\t\tWARNING (true, (\"received receiveOnKickAvatarFromRoom but room [%s] doesn't exist on client.\", msg.getRoomName().c_str())); \n"
+  ]
+ ],
+ "engine/client/library/clientUserInterface/src/shared/core/CuiChatRoomManagerHistory.cpp": [
+  [
+   "\n\t\tconst std::map<uint32, T>::iterator it = theMap.find (sequenceId);\n",
+   "\n\t\tconst typename std::map<uint32, T>::iterator it = theMap.find (sequenceId);\n"
+  ]
+ ],
+ "engine/client/library/clientUserInterface/src/shared/core/CuiCombatManager.cpp": [
+  [
+   "unsigned int pos = 0;",
+   "size_t pos = 0;"
+  ]
+ ],
+ "engine/client/library/clientUserInterface/src/shared/core/CuiLoginManager.cpp": [
+  [
+   "\n\t\t\t\t\tWARNING (true, (\"Received cluster status for unknown cluster %d, [%s:%d]\", data.m_clusterId, data.m_connectionServerAddress, data.m_connectionServerPort));\n",
+   "\n\t\t\t\t\tWARNING (true, (\"Received cluster status for unknown cluster %d, [%s:%d]\", data.m_clusterId, data.m_connectionServerAddress.c_str(), data.m_connectionServerPort));\n"
+  ],
+  [
+   "\n\t\tWARNING (true, (\"Request for invalid avatar id %s\", id.getValueString ()));\n",
+   "\n\t\tWARNING (true, (\"Request for invalid avatar id %s\", id.getValueString ().c_str()));\n"
+  ]
+ ],
+ "engine/client/library/clientUserInterface/src/shared/core/CuiSettings.cpp": [
+  [
+   "\n\t\t\tconst std::map<std::string, T>::const_iterator it = source.find (key);\n",
+   "\n\t\t\tconst typename std::map<std::string, T>::const_iterator it = source.find (key);\n"
+  ]
+ ],
+ "engine/client/library/clientUserInterface/src/shared/page/CuiHueObject.cpp": [
+  [
+   "\n\t\t\tWARNING (true, (\"No property found for %s\", prop_columns));\n",
+   "\n\t\t\tWARNING (true, (\"No property found for %s\", prop_columns.c_str()));\n"
+  ]
+ ],
+ "engine/shared/library/sharedFoundation/src/shared/AutoDeltaNetworkIdPackedMap.h": [
+  [
+   "\n\tvoid AutoDeltaPackedMap<NetworkId, int>::pack(ByteStream & target, const std::string & buffer)\n",
+   "\n\ttemplate<> void AutoDeltaPackedMap<NetworkId, int>::pack(ByteStream & target, const std::string & buffer)\n"
+  ],
+  [
+   "\n\tvoid AutoDeltaPackedMap<NetworkId, int>::unpack(ReadIterator & source, std::string & buffer)\n",
+   "\n\ttemplate<> void AutoDeltaPackedMap<NetworkId, int>::unpack(ReadIterator & source, std::string & buffer)\n"
+  ]
+ ],
+ "engine/shared/library/sharedFoundation/src/shared/BitArray.h": [
+  [
+   "\n\tfriend void Archive::get (ReadIterator &source, BitArray &target);\n",
+   "\n\tfriend void Archive::get (Archive::ReadIterator &source, BitArray &target);\n"
+  ],
+  [
+   "\n\tfriend void Archive::put (ByteStream &target, const BitArray &source);\n",
+   "\n\tfriend void Archive::put (Archive::ByteStream &target, const BitArray &source);\n"
+  ]
+ ],
+ "engine/shared/library/sharedGame/src/shared/core/GameScheduler.cpp": [
+  [
+   "s_scheduler = false;",
+   "s_scheduler = nullptr;"
+  ]
+ ],
+ "engine/shared/library/sharedGame/src/shared/core/SharedBuildoutAreaManager.cpp": [
+  [
+   "areasForScene.push_back();",
+   "areasForScene.emplace_back();"
+  ]
+ ],
+ "engine/shared/library/sharedGame/src/shared/core/WearableEntry.h": [
+  [
+   "\n\tfriend void Archive::get(ReadIterator & source, WearableEntry & target);\n",
+   "\n\tfriend void Archive::get(Archive::ReadIterator & source, WearableEntry & target);\n"
+  ],
+  [
+   "\n\tfriend void Archive::put(ByteStream & target, const WearableEntry & source);\n",
+   "\n\tfriend void Archive::put(Archive::ByteStream & target, const WearableEntry & source);\n"
+  ]
+ ],
+ "engine/shared/library/sharedGame/src/shared/quest/PlayerQuestData.cpp": [
+  [
+   "\n\tvoid Archive::AutoDeltaPackedMap<uint32,PlayerQuestData>::unpack(ReadIterator & source, std::string & buffer)\n",
+   "\n\ttemplate<> void Archive::AutoDeltaPackedMap<uint32,PlayerQuestData>::unpack(ReadIterator & source, std::string & buffer)\n"
+  ],
+  [
+   "\n\tvoid Archive::AutoDeltaPackedMap<uint32,PlayerQuestData>::pack(ByteStream & target, std::string const & buffer)\n",
+   "\n\ttemplate<> void Archive::AutoDeltaPackedMap<uint32,PlayerQuestData>::pack(ByteStream & target, std::string const & buffer)\n"
+  ]
+ ],
+ "engine/shared/library/sharedGame/src/shared/quest/PlayerQuestData.h": [
+  [
+   "\n\tfriend void Archive::get(ReadIterator & source, PlayerQuestData & target);\n",
+   "\n\tfriend void Archive::get(Archive::ReadIterator & source, PlayerQuestData & target);\n"
+  ],
+  [
+   "\n\tfriend void Archive::put(ByteStream & target, const PlayerQuestData & source);\n",
+   "\n\tfriend void Archive::put(Archive::ByteStream & target, const PlayerQuestData & source);\n"
+  ]
+ ],
+ "engine/shared/library/sharedGame/src/shared/travel/TravelManager.cpp": [
+  [
+   "\n\tAnyHopLeastCostRouteList::const_iterator iterFind = ms_anyHopLeastCostRouteList.find(std::make_pair(planetIndex1, planetIndex2));\n\tif (iterFind != ms_singleHopRouteList.end())\n\t{\n",
+   "\n\tAnyHopLeastCostRouteList::const_iterator iterFind = ms_anyHopLeastCostRouteList.find(std::make_pair(planetIndex1, planetIndex2));\n\tif (iterFind != ms_anyHopLeastCostRouteList.end())\n\t{\n"
+  ]
+ ],
+ "engine/shared/library/sharedGame/src/shared/travel/TravelPoint.h": [
+  [
+   "\n\tfriend void Archive::get(ReadIterator& source, TravelPoint& target);\n",
+   "\n\tfriend void Archive::get(Archive::ReadIterator& source, TravelPoint& target);\n"
+  ],
+  [
+   "\n\tfriend void Archive::put(ByteStream& target, const TravelPoint& source);\n",
+   "\n\tfriend void Archive::put(Archive::ByteStream& target, const TravelPoint& source);\n"
+  ]
+ ],
+ "engine/shared/library/sharedNetwork/src/shared/NetworkHandler.cpp": [
+  [
+   "services.inputQueue.push_back();",
+   "services.inputQueue.emplace_back();"
+  ]
+ ],
+ "engine/shared/library/sharedObject/src/shared/container/Container.cpp": [
+  [
+   "m_iterator(0),",
+   "m_iterator(),"
+  ]
+ ],
+ "engine/shared/library/sharedUtility/src/shared/NetworkIdAutoDeltaPackedMap.cpp": [
+  [
+   "\n\tvoid AutoDeltaPackedMap<int, NetworkId>::pack(ByteStream & target, const std::string & buffer)\n",
+   "\n\ttemplate<> void AutoDeltaPackedMap<int, NetworkId>::pack(ByteStream & target, const std::string & buffer)\n"
+  ],
+  [
+   "\n\tvoid AutoDeltaPackedMap<int, NetworkId>::unpack(ReadIterator & source, std::string & buffer)\n",
+   "\n\ttemplate<> void AutoDeltaPackedMap<int, NetworkId>::unpack(ReadIterator & source, std::string & buffer)\n"
+  ]
+ ],
+ "engine/shared/library/sharedUtility/src/shared/TemplateParameter.h": [
+  [
+   "setValue(structTemplate);",
+   "this->setValue(structTemplate);"
+  ],
+  [
+   "setValue(new typename TemplateBase<SP *, SP *>::WeightedList);",
+   "this->setValue(new typename TemplateBase<SP *, SP *>::WeightedList);"
+  ]
+ ],
+ "external/3rd/library/dpvs/implementation/include/dpvsHashKey.hpp": [
+  [
+   "template <> unsigned int HashKey<",
+   "template <> inline unsigned int HashKey<"
+  ]
+ ],
+ "external/3rd/library/dpvs/implementation/include/dpvsNew.hpp": [
+  [
+   "template <> bool IsBuiltin<X>::eval",
+   "template <> inline bool IsBuiltin<X>::eval"
+  ]
+ ],
+ "external/3rd/library/ui/src/shared/property/UIPropertyDescriptor.cpp": [
+  [
+   "\n   return false;\n",
+   "\n   return nullptr;\n"
+  ]
+ ],
+ "external/3rd/library/ui/src/shared/property/UIPropertyRegister.h": [
+  [
+   "\n\t\t\tfor (Entries::iterator eit = entries->begin (); eit != entries->end (); ++eit)\n",
+   "\n\t\t\tfor (typename Entries::iterator eit = entries->begin (); eit != entries->end (); ++eit)\n"
+  ],
+  [
+   "\n\t\tRegisterEntries::iterator it = s_registerEntries.find (reg);\n",
+   "\n\t\ttypename RegisterEntries::iterator it = s_registerEntries.find (reg);\n"
+  ],
+  [
+   "\n\t\t\tconst Entries::iterator it = entries->find (name);\n",
+   "\n\t\t\tconst typename Entries::iterator it = entries->find (name);\n"
+  ]
+ ],
+ "external/3rd/library/ui/src/win32/UIManager.cpp": [
+  [
+   "std::hash_map<UIString, UINarrowString>",
+   "std::map<UIString, UINarrowString>"
+  ]
+ ],
+ "external/ours/library/unicode/src/shared/UnicodeBlocks.h": [
+  [
+   "\n\t\t\tconst NameMap_t::const_iterator iter = m_nameMap.find (name);\n\t\t\tif (iter != m_idMap.end ())\n\t\t\t\treturn (*iter).second;\n",
+   "\n\t\t\tconst NameMap_t::const_iterator iter = m_nameMap.find (name);\n\t\t\tif (iter != m_nameMap.end ())\n\t\t\t\treturn (*iter).second;\n"
+  ]
+ ],
+ "game/client/library/swgClientUserInterface/src/shared/page/SwgCuiAllTargets.cpp": [
+  [
+   "\"INT64_FORMAT_SPECIFIER",
+   "\" INT64_FORMAT_SPECIFIER"
+  ]
+ ],
+ "game/client/library/swgClientUserInterface/src/shared/page/SwgCuiAppearanceTab.cpp": [
+  [
+   "\n\t\t\t\tbool isSkeletalAppearance2 = tangible->getAppearance() ? tangible->getAppearance()->asSkeletalAppearance2() : false;\n",
+   "\n\t\t\t\tbool isSkeletalAppearance2 = tangible->getAppearance() ? tangible->getAppearance()->asSkeletalAppearance2() != nullptr : false;\n"
+  ]
+ ],
+ "game/client/library/swgClientUserInterface/src/shared/page/SwgCuiAvatarCustomizationBase.cpp": [
+  [
+   "\n\t\tfor (T::iterator it = v.begin (); it != v.end (); ++it)\n",
+   "\n\t\tfor (typename T::iterator it = v.begin (); it != v.end (); ++it)\n"
+  ]
+ ],
+ "game/client/library/swgClientUserInterface/src/shared/page/SwgCuiAvatarSimple.h": [
+  [
+   "<SwgCuiAvatarCreationHelper.h>",
+   "<swgClientUserInterface/SwgCuiAvatarCreationHelper.h>"
+  ]
+ ],
+ "game/client/library/swgClientUserInterface/src/shared/page/SwgCuiChatWindow.cpp": [
+  [
+   "\n\t\t}\n\t}\n\n\treturn false;\n}\n\n//----------------------------------------------------------------------\n",
+   "\n\t\t}\n\t}\n\n\treturn nullptr;\n}\n\n//----------------------------------------------------------------------\n"
+  ]
+ ],
+ "game/client/library/swgClientUserInterface/src/shared/page/SwgCuiGroup.cpp": [
+  [
+   "\n\t\t\t\t\t\t\tsprintf(tellMember, \"/tell %s \", member.second);\n",
+   "\n\t\t\t\t\t\t\tsprintf(tellMember, \"/tell %s \", member.second.c_str());\n"
+  ]
+ ],
+ "game/client/library/swgClientUserInterface/src/shared/page/SwgCuiPlanetMap.cpp": [
+  [
+   "\n\t\t\t\tWARNING (true, (\"SwgCuiPlanetMap placing marker for waypoint [%s] [%s] but no such waypoint found.\", ml.m_locationId.getValueString ().c_str (), Unicode::wideToNarrow (ml.m_locationName)));\n",
+   "\n\t\t\t\tWARNING (true, (\"SwgCuiPlanetMap placing marker for waypoint [%s] [%s] but no such waypoint found.\", ml.m_locationId.getValueString ().c_str (), Unicode::wideToNarrow (ml.m_locationName).c_str()));\n"
+  ]
+ ],
+ "game/client/library/swgClientUserInterface/src/shared/page/SwgCuiQuestBuilder.cpp": [
+  [
+   "\n\t\t\t\tWARNING(true, (\"Failed to add slot %s with the CRC %d to our slot map.\", newSlotInfo.slotName, newSlotInfo.slotCrc.getCrc()));\n",
+   "\n\t\t\t\tWARNING(true, (\"Failed to add slot %s with the CRC %d to our slot map.\", newSlotInfo.slotName.c_str(), newSlotInfo.slotCrc.getCrc()));\n"
+  ],
+  [
+   "\n\t\t\t\tWARNING(true, (\"Failed to add slot %s with the CRC %d to our Name-To-Slot map.\", newSlotInfo.slotName, newSlotInfo.slotCrc.getCrc()));\n",
+   "\n\t\t\t\tWARNING(true, (\"Failed to add slot %s with the CRC %d to our Name-To-Slot map.\", newSlotInfo.slotName.c_str(), newSlotInfo.slotCrc.getCrc()));\n"
+  ]
+ ],
+ "game/client/library/swgClientUserInterface/src/shared/page/SwgCuiQuestHelper.cpp": [
+  [
+   "\n\tif (!playerObject.questHasActiveQuest(questCrc))\n\t\treturn false;\n\n",
+   "\n\tif (!playerObject.questHasActiveQuest(questCrc))\n\t\treturn nullptr;\n\n"
+  ]
+ ],
+ "game/client/library/swgClientUserInterface/src/shared/page/SwgCuiSpaceMiningSale.cpp": [
+  [
+   "\n\t\tWARNING(true, (\"SwgCuiSpaceMiningSale invalid station id [%s]\", m_spaceStationId));\n",
+   "\n\t\tWARNING(true, (\"SwgCuiSpaceMiningSale invalid station id [%s]\", m_spaceStationId.getValueString().c_str()));\n"
+  ]
+ ],
+ "game/client/library/swgClientUserInterface/src/shared/parser/SwgCuiCommandParserMount.cpp": [
+  [
+   "\n\t\tsnprintf(buffer, sizeof(buffer) - 1, \"Failed to find/load object template [%s]\\n\", objectTemplateName);\n",
+   "\n\t\tsnprintf(buffer, sizeof(buffer) - 1, \"Failed to find/load object template [%s]\\n\", objectTemplateName.c_str());\n"
+  ]
+ ]
+}

@@ -1,0 +1,37 @@
+# Windows implementation replaced by browser platform
+Os
+OsMemory
+MemoryManager
+ProcessSpawner
+PlatformGlue
+RegistryKey
+FloatingPointUnit
+SseMath
+DirectInput
+
+OsFile
+BinkDLL
+BinkTreeFileIO
+BinkVideo
+SetupDll
+
+# Optional Win32 services
+SwgVideoCapture
+VideoList
+HTTPPoster
+TCPConnection
+TCPManager
+VeTime
+VeCritsec
+DebugHelp
+SwgCuiG15Lcd
+IMEManager
+UIClipboard
+ClientHeadTracking
+CuiVoiceChatManager
+CuiVoiceChatEventHandler
+OverlappedTcp
+TcpClient
+TcpServer
+Sock
+UdpSock
